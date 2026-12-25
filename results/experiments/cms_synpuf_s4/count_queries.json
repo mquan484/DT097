@@ -1,0 +1,2096 @@
+{
+  "dataset_id": "cms_synpuf_s4",
+  "locked_at": "milestone_1_before_training",
+  "domain_source": "public_schema_codebook_only",
+  "estimation_rule": "Uniform distribution over each published EC numerical interval intersected with public codebook domain (zero raw Train support inspection) and DGH leaf set, weighted by exact EC SA frequencies",
+  "small_count_rule": "Bounded relative error uses sanity_bound = max(1, round(0.01 * N_train)); queries with true_count < 25 are additionally summarized separately via MAE; both absolute and relative errors are reported",
+  "min_support": 25,
+  "sanity_fraction": 0.01,
+  "queries": [
+    {
+      "query_id": "Q001",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "age_band": [
+          82.0,
+          88.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q002",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          0.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q003",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q004",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q005",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          0.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q006",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "Other"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q007",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q008",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q009",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q010",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q011",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          4.0,
+          5.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q012",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q013",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "age_band": [
+          67.0,
+          77.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q014",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "South"
+        ]
+      },
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q015",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "White"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q016",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q017",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q018",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q019",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q020",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q021",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          7.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q022",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "White"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q023",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q024",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "Hispanic",
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q025",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          60.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q026",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          5.0,
+          5.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q027",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q028",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          1.0,
+          3.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q029",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Northeast"
+        ]
+      },
+      "sa_values": [
+        "0",
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q030",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q031",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q032",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          4.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "0",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q033",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q034",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          72.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q035",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          3.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q036",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          5.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q037",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q038",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          2.0,
+          3.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q039",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Other"
+        ]
+      },
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q040",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          82.0,
+          82.0
+        ],
+        "cost_band_08": [
+          5.0,
+          5.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q041",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "age_band": [
+          82.0,
+          88.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1",
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q042",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest"
+        ]
+      },
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q043",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "West"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q044",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Other_US",
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q045",
+      "family": "qi2_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "South",
+          "West"
+        ],
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q046",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          72.0,
+          72.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q047",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          82.0,
+          88.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "South"
+        ]
+      },
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q048",
+      "family": "qi2_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "Hispanic"
+        ],
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q049",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q050",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          60.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": [
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q051",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "0",
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q052",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "age_band": [
+          88.0,
+          88.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q053",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          77.0,
+          77.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q054",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Other"
+        ]
+      },
+      "sa_values": [
+        "0"
+      ]
+    },
+    {
+      "query_id": "Q055",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "2",
+        "3"
+      ]
+    },
+    {
+      "query_id": "Q056",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q057",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Hispanic",
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q058",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "age_band": [
+          88.0,
+          88.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q059",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          5.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Other_US",
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "4+"
+      ]
+    },
+    {
+      "query_id": "Q060",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          3.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Northeast"
+        ]
+      },
+      "sa_values": [
+        "2"
+      ]
+    },
+    {
+      "query_id": "Q061",
+      "family": "qi2_only",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ],
+        "age_band": [
+          60.0,
+          60.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q062",
+      "family": "qi2_only",
+      "num_ranges": {
+        "cost_band_08": [
+          2.0,
+          3.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q063",
+      "family": "qi2_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q064",
+      "family": "qi2_only",
+      "num_ranges": {
+        "age_band": [
+          67.0,
+          77.0
+        ],
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q065",
+      "family": "qi2_only",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q066",
+      "family": "qi2_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q067",
+      "family": "qi2_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Northeast"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q068",
+      "family": "qi2_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q069",
+      "family": "qi2_only",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q070",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "Other_US",
+          "South"
+        ],
+        "race": [
+          "Black",
+          "Hispanic"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q071",
+      "family": "qi2_only",
+      "num_ranges": {
+        "cost_band_08": [
+          2.0,
+          3.0
+        ],
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q072",
+      "family": "qi2_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q073",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ],
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "Other_US",
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q074",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q075",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q076",
+      "family": "qi2_only",
+      "num_ranges": {
+        "age_band": [
+          77.0,
+          88.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q077",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "Other_US",
+          "South"
+        ],
+        "race": [
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q078",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "South",
+          "West"
+        ],
+        "race": [
+          "Black",
+          "Other",
+          "White"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q079",
+      "family": "qi2_only",
+      "num_ranges": {
+        "age_band": [
+          67.0,
+          67.0
+        ],
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q080",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ],
+        "age_band": [
+          72.0,
+          82.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q081",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q082",
+      "family": "qi2_only",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          72.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q083",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q084",
+      "family": "qi2_only",
+      "num_ranges": {
+        "cost_band_08": [
+          4.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q085",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "race": [
+          "Black",
+          "White"
+        ],
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q086",
+      "family": "qi2_only",
+      "num_ranges": {
+        "age_band": [
+          72.0,
+          82.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "South"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q087",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Northeast",
+          "Other_US",
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q088",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ],
+        "race": [
+          "Hispanic"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q089",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ],
+        "us_region": [
+          "Other_US"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q090",
+      "family": "qi2_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q091",
+      "family": "qi3_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q092",
+      "family": "qi3_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "age_band": [
+          60.0,
+          60.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "Other_US",
+          "South"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q093",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ],
+        "age_band": [
+          67.0,
+          67.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q094",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          72.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ],
+        "race": [
+          "Black",
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q095",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          88.0,
+          88.0
+        ],
+        "cost_band_08": [
+          5.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Northeast",
+          "South"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q096",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ],
+        "us_region": [
+          "Other_US",
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q097",
+      "family": "qi3_only",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          5.0
+        ],
+        "age_band": [
+          77.0,
+          82.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q098",
+      "family": "qi3_only",
+      "num_ranges": {
+        "cost_band_08": [
+          1.0,
+          1.0
+        ],
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q099",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          60.0,
+          60.0
+        ],
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Hispanic",
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q100",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          77.0,
+          82.0
+        ],
+        "cost_band_08": [
+          3.0,
+          5.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q101",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Hispanic"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q102",
+      "family": "qi3_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q103",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q104",
+      "family": "qi3_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q105",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Northeast",
+          "Other_US"
+        ],
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q106",
+      "family": "qi3_only",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          5.0
+        ],
+        "esrd_flag": [
+          1.0,
+          1.0
+        ],
+        "age_band": [
+          77.0,
+          82.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q107",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Northeast",
+          "Other_US",
+          "South",
+          "West"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q108",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest"
+        ],
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q109",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          77.0,
+          82.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Other"
+        ],
+        "sex": [
+          "Female"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q110",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ],
+        "age_band": [
+          88.0,
+          88.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Black",
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q111",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          77.0,
+          88.0
+        ],
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ],
+        "esrd_flag": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q112",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q113",
+      "family": "qi3_only",
+      "num_ranges": {
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ],
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ],
+        "age_band": [
+          60.0,
+          67.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q114",
+      "family": "qi3_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "sex": [
+          "Female"
+        ],
+        "race": [
+          "Hispanic",
+          "Other",
+          "White"
+        ],
+        "us_region": [
+          "Northeast",
+          "South"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q115",
+      "family": "qi3_only",
+      "num_ranges": {
+        "age_band": [
+          72.0,
+          77.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ],
+        "race": [
+          "Hispanic"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q116",
+      "family": "qi3_only",
+      "num_ranges": {
+        "cost_band_08": [
+          3.0,
+          3.0
+        ]
+      },
+      "cat_sets": {
+        "race": [
+          "Hispanic"
+        ],
+        "us_region": [
+          "Other_US"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q117",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Midwest",
+          "West"
+        ],
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q118",
+      "family": "qi3_only",
+      "num_ranges": {
+        "prior_ip_08": [
+          1.0,
+          1.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ],
+        "race": [
+          "Black",
+          "Other"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q119",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          1.0,
+          1.0
+        ],
+        "prior_ip_08": [
+          0.0,
+          0.0
+        ]
+      },
+      "cat_sets": {
+        "us_region": [
+          "Other_US",
+          "South"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q120",
+      "family": "qi3_only",
+      "num_ranges": {
+        "esrd_flag": [
+          0.0,
+          0.0
+        ],
+        "hi_cov_months": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "sex": [
+          "Male"
+        ]
+      },
+      "sa_values": []
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "agency": "Centers for Medicare & Medicaid Services (CMS), U.S. HHS",
+  "release": "CMS 2008-2010 Data Entrepreneurs' Synthetic Public Use File (DE-SynPUF) DE 1.0, Sample 4",
+  "version": "DE 1.0 (2008-2009 Beneficiary Summary Files)",
+  "url": "https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files/cms-2008-2010-data-entrepreneurs-synthetic-public-use-file-de-synpuf/de10-sample-4",
+  "license": "U.S. Government Public Use File (Public Domain)",
+  "terms": "https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files",
+  "retrieved_date": "2026-12-06",
+  "raw_files": {
+    "2008": {
+      "file": "cms_synpuf_s4_2008.zip",
+      "bytes": 3116834,
+      "sha256": "2be370949f232a9495146c25d2d7b3bdeedeba6ab272361d472f986cc918703b"
+    },
+    "2009": {
+      "file": "cms_synpuf_s4_2009.zip",
+      "bytes": 3175943,
+      "sha256": "c41eb893ae8a7fa75ada4166fe30c4282ffb56958816f234fc9d344ceed14021"
+    }
+  },
+  "schema": {
+    "dataset_id": "cms_synpuf_s4",
+    "role": "main",
+    "domain": "medicare_claims",
+    "qi_num": [
+      "age_band",
+      "cost_band_08",
+      "hi_cov_months",
+      "prior_ip_08",
+      "esrd_flag"
+    ],
+    "qi_cat": [
+      "sex",
+      "race",
+      "us_region"
+    ],
+    "non_qi_num": [],
+    "non_qi_cat": [],
+    "sa_col": "chronic_burden_tier",
+    "sa_order": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4+"
+    ],
+    "emd_mode": "ordered",
+    "target_col": "ip_reimb_2009",
+    "group_cols": [
+      "sex",
+      "race"
+    ],
+    "subject_id_col": "DESYNPUF_ID",
+    "dgh": {
+      "sex": {
+        "Male": [
+          "Male",
+          "*"
+        ],
+        "Female": [
+          "Female",
+          "*"
+        ]
+      },
+      "race": {
+        "White": [
+          "White",
+          "*"
+        ],
+        "Black": [
+          "Black",
+          "NonWhite",
+          "*"
+        ],
+        "Hispanic": [
+          "Hispanic",
+          "NonWhite",
+          "*"
+        ],
+        "Other": [
+          "Other",
+          "NonWhite",
+          "*"
+        ]
+      },
+      "us_region": {
+        "Northeast": [
+          "Northeast",
+          "East_US",
+          "*"
+        ],
+        "South": [
+          "South",
+          "East_US",
+          "*"
+        ],
+        "Midwest": [
+          "Midwest",
+          "Central_West_US",
+          "*"
+        ],
+        "West": [
+          "West",
+          "Central_West_US",
+          "*"
+        ],
+        "Other_US": [
+          "Other_US",
+          "Central_West_US",
+          "*"
+        ]
+      }
+    },
+    "num_domains": {
+      "age_band": [
+        60.0,
+        67.0,
+        72.0,
+        77.0,
+        82.0,
+        88.0
+      ],
+      "cost_band_08": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0
+      ],
+      "hi_cov_months": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "prior_ip_08": [
+        0.0,
+        1.0
+      ],
+      "esrd_flag": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "raw_audit": {
+    "rows_raw": 116279,
+    "rows_raw_2009": 114528,
+    "duplicate_rows_2008": 0,
+    "duplicate_rows_2009": 0,
+    "rows_alive_2008_linked_2009": 114528,
+    "rows_cleaned": 30000,
+    "raw_columns_2008": 32,
+    "missing_selected_cols": 0
+  },
+  "cleaning_and_design_notes": {
+    "unit": "One synthetic Medicare beneficiary (DESYNPUF_ID)",
+    "outcome_definition": "ip_reimb_2009 = 1 iff 2009 Medicare annual inpatient reimbursement MEDREIMB_IP > 0 (CMS DE 1.0 Beneficiary Summary codebook). Represents positive Medicare inpatient reimbursement rather than all inpatient admission claims.",
+    "temporal_boundary": "All QIs and SA come from 2008 Beneficiary Summary; outcome ip_reimb_2009 comes strictly from 2009 Beneficiary Summary for beneficiaries alive throughout 2008.",
+    "subsampling": "Deterministic stratified cohort of 30000 unique beneficiaries (seed=42) from 114528 linked alive-2008 beneficiaries.",
+    "qi_transforms": "age_band (6 Medicare age bands), cost_band_08 (6 reimbursement bands), us_region (52 state codes -> 5 Census regions with 2-level DGH)."
+  },
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 18000,
+      "positive_count": 2896,
+      "positive_rate": 0.1608888888888889,
+      "sa_counts": {
+        "0": 6961,
+        "4+": 5133,
+        "2": 2087,
+        "1": 2070,
+        "3": 1749
+      },
+      "sha256": "ba1f89eb9674da4e20322fb5013060d113b5b722054d81319b37901686ae00f7",
+      "entity_ids_sha256": "f5ba1edd3525b86338c08207fd347b7289d1fba492a5b5ea13eee0141ea72704",
+      "unique_entities": 18000
+    },
+    "val": {
+      "rows": 6000,
+      "positive_count": 965,
+      "positive_rate": 0.16083333333333333,
+      "sa_counts": {
+        "0": 2294,
+        "4+": 1723,
+        "2": 698,
+        "1": 693,
+        "3": 592
+      },
+      "sha256": "9682ca65e85c5ed95145cbaa276b776a985975deb383603e21ca1930c090ae1d",
+      "entity_ids_sha256": "ad518b6652a6a5f401a4c0c58bdfd5256730f3a6ca19347e624ea3b11c7c6e3f",
+      "unique_entities": 6000
+    },
+    "test": {
+      "rows": 6000,
+      "positive_count": 965,
+      "positive_rate": 0.16083333333333333,
+      "sa_counts": {
+        "0": 2385,
+        "4+": 1647,
+        "1": 707,
+        "2": 652,
+        "3": 609
+      },
+      "sha256": "c655e40610e4c07c7ebc7e8f0e6768039d01df1c005a3d57427fb7c9231f72cd",
+      "entity_ids_sha256": "2a5eded183a3e0642d645fac69b31d552238307969bb6f34cf22299c919e12a6",
+      "unique_entities": 6000
+    }
+  },
+  "balance_and_leakage_audit": {
+    "leakage": {
+      "entity_overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "forbidden_in_features": []
+    },
+    "categorical_balance": {
+      "ip_reimb_2009": {
+        "counts": {
+          "train": {
+            "0": 15104,
+            "1": 2896
+          },
+          "val": {
+            "0": 5035,
+            "1": 965
+          },
+          "test": {
+            "0": 5035,
+            "1": 965
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.8391111111111111,
+            "1": 0.1608888888888889
+          },
+          "val": {
+            "0": 0.8391666666666666,
+            "1": 0.16083333333333333
+          },
+          "test": {
+            "0": 0.8391666666666666,
+            "1": 0.16083333333333333
+          }
+        },
+        "max_prop_diff": 5.555555555555869e-05,
+        "cramers_v": 7.407720672211096e-05,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.9999176918991614
+      },
+      "chronic_burden_tier": {
+        "counts": {
+          "train": {
+            "0": 6961,
+            "1": 2070,
+            "2": 2087,
+            "3": 1749,
+            "4+": 5133
+          },
+          "val": {
+            "0": 2294,
+            "1": 693,
+            "2": 698,
+            "3": 592,
+            "4+": 1723
+          },
+          "test": {
+            "0": 2385,
+            "1": 707,
+            "2": 652,
+            "3": 609,
+            "4+": 1647
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.38672222222222224,
+            "1": 0.115,
+            "2": 0.11594444444444445,
+            "3": 0.09716666666666667,
+            "4+": 0.2851666666666667
+          },
+          "val": {
+            "0": 0.38233333333333336,
+            "1": 0.1155,
+            "2": 0.11633333333333333,
+            "3": 0.09866666666666667,
+            "4+": 0.2871666666666667
+          },
+          "test": {
+            "0": 0.3975,
+            "1": 0.11783333333333333,
+            "2": 0.10866666666666666,
+            "3": 0.1015,
+            "4+": 0.2745
+          }
+        },
+        "max_prop_diff": 0.015166666666666662,
+        "cramers_v": 0.011261898193947345,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.4724807273123257
+      },
+      "sex": {
+        "counts": {
+          "train": {
+            "Female": 10046,
+            "Male": 7954
+          },
+          "val": {
+            "Female": 3257,
+            "Male": 2743
+          },
+          "test": {
+            "Female": 3410,
+            "Male": 2590
+          }
+        },
+        "proportions": {
+          "train": {
+            "Female": 0.5581111111111111,
+            "Male": 0.4418888888888889
+          },
+          "val": {
+            "Female": 0.5428333333333333,
+            "Male": 0.45716666666666667
+          },
+          "test": {
+            "Female": 0.5683333333333334,
+            "Male": 0.43166666666666664
+          }
+        },
+        "max_prop_diff": 0.025500000000000078,
+        "cramers_v": 0.0164241311379973,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.0174872846325956
+      },
+      "race": {
+        "counts": {
+          "train": {
+            "Black": 1893,
+            "Hispanic": 371,
+            "Other": 744,
+            "White": 14992
+          },
+          "val": {
+            "Black": 613,
+            "Hispanic": 160,
+            "Other": 251,
+            "White": 4976
+          },
+          "test": {
+            "Black": 674,
+            "Hispanic": 133,
+            "Other": 253,
+            "White": 4940
+          }
+        },
+        "proportions": {
+          "train": {
+            "Black": 0.10516666666666667,
+            "Hispanic": 0.02061111111111111,
+            "Other": 0.04133333333333333,
+            "White": 0.8328888888888889
+          },
+          "val": {
+            "Black": 0.10216666666666667,
+            "Hispanic": 0.02666666666666667,
+            "Other": 0.041833333333333333,
+            "White": 0.8293333333333334
+          },
+          "test": {
+            "Black": 0.11233333333333333,
+            "Hispanic": 0.022166666666666668,
+            "Other": 0.042166666666666665,
+            "White": 0.8233333333333334
+          }
+        },
+        "max_prop_diff": 0.010166666666666657,
+        "cramers_v": 0.013701363550456062,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.08056211147023909
+      }
+    },
+    "numeric_smd": {
+      "age_band": {
+        "train_mean": 72.86483333333334,
+        "train_std": 8.846193138020933,
+        "train_vs_val_smd": -0.003425635944177562,
+        "train_vs_test_smd": 0.006434826843047147
+      },
+      "cost_band_08": {
+        "train_mean": 2.0579444444444444,
+        "train_std": 1.6440003156508602,
+        "train_vs_val_smd": 0.001865585689261327,
+        "train_vs_test_smd": -0.022683537434897906
+      },
+      "hi_cov_months": {
+        "train_mean": 11.105555555555556,
+        "train_std": 2.9027369299998504,
+        "train_vs_val_smd": 0.004003468077065319,
+        "train_vs_test_smd": 0.0323594982086772
+      },
+      "prior_ip_08": {
+        "train_mean": 0.13333333333333333,
+        "train_std": 0.33994407726170894,
+        "train_vs_val_smd": -0.012338887153696085,
+        "train_vs_test_smd": -0.011345630215449168
+      },
+      "esrd_flag": {
+        "train_mean": 0.07072222222222223,
+        "train_std": 0.25636739428579225,
+        "train_vs_val_smd": -0.00021673620398404255,
+        "train_vs_test_smd": 0.00043323656860260124
+      }
+    },
+    "split_rows": {
+      "train": 18000,
+      "val": 6000,
+      "test": 6000
+    }
+  },
+  "count_queries_sha256": "dc2aebc638af292bfe69a9c21552a60c546af11ef828837632246a86b1540240",
+  "milestone1_lock_sha256": "7d721e3a28af79a78d56e29e2d808922ccec50f9c6db2f34510c1519dd13959c"
+}

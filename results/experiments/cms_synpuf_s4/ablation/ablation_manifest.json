@@ -1,0 +1,64 @@
+{
+  "dataset_id": "cms_synpuf_s4",
+  "phase": "ablation",
+  "variants": [
+    "FUM_FULL",
+    "FUM_NO_RISK_PENALTY",
+    "FUM_NO_QI_SIGNAL",
+    "FUM_ALT_LABEL",
+    "FUM_ALT_STRATEGY",
+    "FUM_NO_RISK_CAP"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "klt": [
+    20,
+    3,
+    0.25,
+    "distinct"
+  ],
+  "milestone1_sha256": "7d721e3a28af79a78d56e29e2d808922ccec50f9c6db2f34510c1519dd13959c",
+  "milestone2_sha256": "3127232862b287450ccc36386960fcb86da635cab224325bc25a79a3d42bd5e4",
+  "milestone2_thresholds_ablation_sha256": "592ce3ed136dbe4887e6cef8183882e5e61f43fb18f9b536b27dd4e78ee5adee",
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "python": "3.11.6",
+    "cpu": "AMD64 Family 23 Model 24 Stepping 1, AuthenticAMD",
+    "threads": 2,
+    "author_commit": "160b63e973defe023357a0ca359e6223fb68573b",
+    "packages": {
+      "numpy": "2.4.6",
+      "pandas": "3.1.2",
+      "scipy": "1.17.1",
+      "scikit-learn": "1.9.1",
+      "pyarrow": "26.0.1"
+    },
+    "code_sha256": {
+      "__init__.py": "d4d347d92bd9afc9d78abe15cbe3a3892d4a4da3fcae28f8e87a93b5bdfc83d6",
+      "anonymizers/__init__.py": "f3602e495775805e28b0512f98f8a07b193670c8a3bf1fec869456fbea0f7c93",
+      "anonymizers/anonymize.py": "bf1f27d9558191c0928b020802a869a0bd10b52663a201bdd0fe4ba5d04f4ad8",
+      "anonymizers/fair_utility_mondrian.py": "d4a88d3868d870d4123c44a958ceda7b4a9fabae256b4042b466df94bb0c09d6",
+      "anonymizers/published_anonymizers.py": "41db8a1282acbb3ab89d80d5a9a3e6412cb1819b391a4d7cb4a59825bb311c8a",
+      "anonymizers/registry.py": "a76c2809f2aad76babc7ac4a7fc8c6c29695bd9919a763825acff1aeb2f467af",
+      "anonymizers/utility_partition.py": "ada7aef4ab3af839cce16f3d94d18b9c2c705b496a0e8ee686a3b78b04866aec",
+      "evaluation/__init__.py": "1afd28ac9f8d6b1f4a3b55fe67cb34fffb4fbf7923ba0e489ec45794acbed5d7",
+      "evaluation/count_queries.py": "4343104a61c07f36aeb8ca6b660a4822b3bc64fea5dbc323935414ae92c52f55",
+      "evaluation/evaluate.py": "d774ffb6d080b95aa34e9da7f937dcf9414f1edfc16bc4445cc6ee6710692139",
+      "evaluation/fairness_metrics.py": "58b09a6ea27b7906b159b72dbde6222aa306550aa9778c954e2c151c33c78c54",
+      "evaluation/models.py": "2d0aa9539de639bd3bc77882d4a00dfc4a3664cfc00958e2a3ea7eef626af046",
+      "evaluation/privacy_metrics.py": "9ee90691e35a6c9cdbb238e25722030d27511b0b911f76659e8de3f07ff8a580",
+      "pipeline/__init__.py": "bda3f73ebd333f60ae83cd497cae1fb15289302ecd5cd9af55b387bd33da50c9",
+      "pipeline/config.py": "e0ece658b96801bea03c8a438c9e601e509cc482085703b07e1b23ff931ff99f",
+      "pipeline/data_prep.py": "6d39c8c989c67cf1354f5a25c1c27f1b977b80a463cdfaef72d37a11074bd263",
+      "pipeline/official_benchmark.py": "449c8089b982583d0a402a651f0a5263f55ef5427c95f5648785f6defe5a96fa",
+      "pipeline/official_datasets.py": "e3993feb2bfd4e5494855c2039e0bf4bb2ea0a03198c424da04d4f826e4545ce",
+      "replication/__init__.py": "d9391e3129daabd13023d320309d66f9180d6fd7f5698d25c46b91bc84257021",
+      "replication/anjana_hospital.py": "93fa1cc947c0927b5809a103c73438c56af89d709945046f0801da5fabb00bc3",
+      "reporting/__init__.py": "37f40a9a341e90d259871c08360373be29bc5195fed76fbe6530ccb34fd8e82a",
+      "reporting/build_final_report.py": "81cbdf7ed300d707f2f44eac68a886aaa53decce00a4e54a0edd53036c56702b"
+    }
+  }
+}

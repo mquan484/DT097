@@ -1,0 +1,4 @@
+﻿Thi_nghiem,So_dong,Khop_bai_goc,min_k,min_distinct_l,max_nominal_emd,So_nhom_EC,Rui_ro_lien_ket,Suppression_pct,Thoi_gian_s
+Tái lập k-anonymity ANJANA (k=2),13,Trùng khớp bài gốc,2,1,0.6154,5,0.3846,0.0,0.0372
+"Tái lập l-diversity ANJANA (k=2, distinct l=2)",13,Trùng khớp bài gốc,3,3,0.2821,3,0.2308,0.0,0.0664
+"Mở rộng t-closeness (k=2, l=2, t=0,50)",13,Mở rộng,3,3,0.2821,3,0.2308,0.0,0.0863

@@ -1,0 +1,408 @@
+{
+  "agency": "National Center for Health Statistics (NCHS), U.S. Centers for Disease Control and Prevention (CDC)",
+  "release": "2016 NHCS-NDI Public-Use Synthetic Linked Dataset (Implicate 1, Last-Encounter Inpatient Known-Alive Discharge Cohort)",
+  "version": "v11_imp01_final",
+  "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/synthetic_data/NCHS_NDI/",
+  "license": "U.S. Government Public-Use Synthetic Data (Public Domain)",
+  "terms": "https://www.cdc.gov/nchs/data-linkage/index.htm",
+  "retrieved_date": "2026-12-06",
+  "raw_files": {
+    "implicate_1": {
+      "file": "cdc_nhcs_ndi_imp01.csv",
+      "bytes": 294433941,
+      "sha256": "19d3203f47fe584f392efdd2392a4cf26dcda12c7c63ab70133152e9ef29feb5"
+    }
+  },
+  "schema": {
+    "dataset_id": "cdc_nhcs_ndi",
+    "role": "external_2",
+    "domain": "hospital_care_mortality",
+    "qi_num": [
+      "age_band",
+      "enc_month",
+      "tot_ed_enc",
+      "tot_ip_enc",
+      "tot_icu_days"
+    ],
+    "qi_cat": [
+      "sex",
+      "race_eth",
+      "urban_rural"
+    ],
+    "non_qi_num": [],
+    "non_qi_cat": [],
+    "sa_col": "comorbidity_tier",
+    "sa_order": [
+      "0",
+      "1",
+      "2",
+      "3+"
+    ],
+    "emd_mode": "ordered",
+    "target_col": "followup_mort",
+    "group_cols": [
+      "sex",
+      "race_eth"
+    ],
+    "subject_id_col": "SEQNUM",
+    "dgh": {
+      "sex": {
+        "Male": [
+          "Male",
+          "*"
+        ],
+        "Female": [
+          "Female",
+          "*"
+        ]
+      },
+      "race_eth": {
+        "Group_1": [
+          "Group_1",
+          "*"
+        ],
+        "Group_2": [
+          "Group_2",
+          "NonGroup1",
+          "*"
+        ],
+        "Group_3": [
+          "Group_3",
+          "NonGroup1",
+          "*"
+        ],
+        "Group_4": [
+          "Group_4",
+          "NonGroup1",
+          "*"
+        ]
+      },
+      "urban_rural": {
+        "Metro": [
+          "Metro",
+          "*"
+        ],
+        "Micropolitan": [
+          "Micropolitan",
+          "NonMetro",
+          "*"
+        ],
+        "Rural": [
+          "Rural",
+          "NonMetro",
+          "*"
+        ]
+      }
+    },
+    "num_domains": {
+      "age_band": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "enc_month": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "tot_ed_enc": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ],
+      "tot_ip_enc": [
+        1.0,
+        2.0
+      ],
+      "tot_icu_days": [
+        0.0,
+        1.0,
+        2.0,
+        3.0
+      ]
+    }
+  },
+  "raw_audit": {
+    "rows_raw": 2916833,
+    "rows_any_inpatient": 1048279,
+    "rows_last_encounter_inpatient": 902968,
+    "rows_known_alive_ip_discharge": 767859,
+    "rows_cleaned": 30000,
+    "raw_columns_total": 47,
+    "missing_selected_cols": 0
+  },
+  "cleaning_and_design_notes": {
+    "unit": "One synthetic NHCS hospital patient with last encounter = Inpatient and known alive discharge status (SEQNUM)",
+    "outcome_definition": "followup_mort = MORTSTAT (end-of-follow-up mortality status via 2016-2017 NDI linkage, per CDC NHCS-NDI codebook).",
+    "provenance_note": "Official U.S. CDC/NCHS 2016 NHCS-NDI synthetic linked dataset (Public Domain).",
+    "leakage_guard": "Restricted strictly to LAST_ENC_SETTING == 2 (Inpatient; excluding 145,311 ED-last-encounter records) and DSCHRG_STUS_CD in {1,2,3,6} (known alive discharge; excluding 4=expired 100% mort, 5=hospice 95.8% mort, and 7=unknown/missing); excluded both LAST_ENC_SETTING and DSCHRG_STUS_CD from all features.",
+    "subsampling": "Deterministic stratified cohort of 30000 unique SEQNUM records (seed=42) from 767859 codebook-clean patients."
+  },
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 18000,
+      "positive_count": 1901,
+      "positive_rate": 0.10561111111111111,
+      "sa_counts": {
+        "1": 6129,
+        "0": 5699,
+        "2": 3862,
+        "3+": 2310
+      },
+      "sha256": "a32b3afe7b2d407b6ea29db31674ccaaef6c2792d190c04e3598ff1b6b2f2063",
+      "entity_ids_sha256": "da031e05d44cc15ae19b629cb5c78528b38f6cd5224dca1d097f7ee134b459f2",
+      "unique_entities": 18000
+    },
+    "val": {
+      "rows": 6000,
+      "positive_count": 634,
+      "positive_rate": 0.10566666666666667,
+      "sa_counts": {
+        "1": 2016,
+        "0": 1969,
+        "2": 1252,
+        "3+": 763
+      },
+      "sha256": "cb73ab51915617d50e310e245848172c24b789e0b55ddb9866e2bc7ffc1de581",
+      "entity_ids_sha256": "4ada6c05197d6011bb810fda78a961d9293a3e5cbd4ff59e9b43ff2affea9fc3",
+      "unique_entities": 6000
+    },
+    "test": {
+      "rows": 6000,
+      "positive_count": 634,
+      "positive_rate": 0.10566666666666667,
+      "sa_counts": {
+        "1": 1974,
+        "0": 1966,
+        "2": 1273,
+        "3+": 787
+      },
+      "sha256": "c028c6325a25decc86d082ecf472da4dd1b505e0d589411639798e038c65a464",
+      "entity_ids_sha256": "8128f55870e252d20d9af1573c5e26f8c867e5960ccc917d449b9db594b76c14",
+      "unique_entities": 6000
+    }
+  },
+  "balance_and_leakage_audit": {
+    "leakage": {
+      "entity_overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "forbidden_in_features": []
+    },
+    "categorical_balance": {
+      "followup_mort": {
+        "counts": {
+          "train": {
+            "0": 16099,
+            "1": 1901
+          },
+          "val": {
+            "0": 5366,
+            "1": 634
+          },
+          "test": {
+            "0": 5366,
+            "1": 634
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.8943888888888889,
+            "1": 0.10561111111111111
+          },
+          "val": {
+            "0": 0.8943333333333333,
+            "1": 0.10566666666666667
+          },
+          "test": {
+            "0": 0.8943333333333333,
+            "1": 0.10566666666666667
+          }
+        },
+        "max_prop_diff": 5.5555555555586444e-05,
+        "cramers_v": 8.854719766867286e-05,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.9998823978224537
+      },
+      "comorbidity_tier": {
+        "counts": {
+          "train": {
+            "0": 5699,
+            "1": 6129,
+            "2": 3862,
+            "3+": 2310
+          },
+          "val": {
+            "0": 1969,
+            "1": 2016,
+            "2": 1252,
+            "3+": 763
+          },
+          "test": {
+            "0": 1966,
+            "1": 1974,
+            "2": 1273,
+            "3+": 787
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.3166111111111111,
+            "1": 0.3405,
+            "2": 0.21455555555555555,
+            "3+": 0.12833333333333333
+          },
+          "val": {
+            "0": 0.32816666666666666,
+            "1": 0.336,
+            "2": 0.20866666666666667,
+            "3+": 0.12716666666666668
+          },
+          "test": {
+            "0": 0.32766666666666666,
+            "1": 0.329,
+            "2": 0.21216666666666667,
+            "3+": 0.13116666666666665
+          }
+        },
+        "max_prop_diff": 0.011555555555555541,
+        "cramers_v": 0.009860573580867147,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.44205698868116505
+      },
+      "sex": {
+        "counts": {
+          "train": {
+            "Female": 10918,
+            "Male": 7082
+          },
+          "val": {
+            "Female": 3670,
+            "Male": 2330
+          },
+          "test": {
+            "Female": 3630,
+            "Male": 2370
+          }
+        },
+        "proportions": {
+          "train": {
+            "Female": 0.6065555555555555,
+            "Male": 0.39344444444444443
+          },
+          "val": {
+            "Female": 0.6116666666666667,
+            "Male": 0.3883333333333333
+          },
+          "test": {
+            "Female": 0.605,
+            "Male": 0.395
+          }
+        },
+        "max_prop_diff": 0.00666666666666671,
+        "cramers_v": 0.0046707515204906435,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.7209115713158027
+      },
+      "race_eth": {
+        "counts": {
+          "train": {
+            "Group_1": 11511,
+            "Group_2": 1751,
+            "Group_3": 1466,
+            "Group_4": 3272
+          },
+          "val": {
+            "Group_1": 3786,
+            "Group_2": 571,
+            "Group_3": 504,
+            "Group_4": 1139
+          },
+          "test": {
+            "Group_1": 3767,
+            "Group_2": 581,
+            "Group_3": 532,
+            "Group_4": 1120
+          }
+        },
+        "proportions": {
+          "train": {
+            "Group_1": 0.6395,
+            "Group_2": 0.09727777777777778,
+            "Group_3": 0.08144444444444444,
+            "Group_4": 0.1817777777777778
+          },
+          "val": {
+            "Group_1": 0.631,
+            "Group_2": 0.09516666666666666,
+            "Group_3": 0.084,
+            "Group_4": 0.18983333333333333
+          },
+          "test": {
+            "Group_1": 0.6278333333333334,
+            "Group_2": 0.09683333333333333,
+            "Group_3": 0.08866666666666667,
+            "Group_4": 0.18666666666666668
+          }
+        },
+        "max_prop_diff": 0.011666666666666603,
+        "cramers_v": 0.010043896191589484,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.4173024715027369
+      }
+    },
+    "numeric_smd": {
+      "age_band": {
+        "train_mean": 2.0759444444444446,
+        "train_std": 0.9541748731563543,
+        "train_vs_val_smd": 0.010972304903151832,
+        "train_vs_test_smd": -0.009373461181537857
+      },
+      "enc_month": {
+        "train_mean": 6.976666666666667,
+        "train_std": 3.476542713907674,
+        "train_vs_val_smd": 0.011121601580971825,
+        "train_vs_test_smd": 0.011729756118671933
+      },
+      "tot_ed_enc": {
+        "train_mean": 0.7865,
+        "train_std": 0.9082138867170988,
+        "train_vs_val_smd": -0.003324846528789918,
+        "train_vs_test_smd": 0.0025783896017840986
+      },
+      "tot_ip_enc": {
+        "train_mean": 1.183111111111111,
+        "train_std": 0.3867683320025351,
+        "train_vs_val_smd": 0.010013633357330706,
+        "train_vs_test_smd": -0.014158969846046076
+      },
+      "tot_icu_days": {
+        "train_mean": 0.6577222222222222,
+        "train_std": 1.1420627273681492,
+        "train_vs_val_smd": 0.015173345660627585,
+        "train_vs_test_smd": 0.014150341376076965
+      }
+    },
+    "split_rows": {
+      "train": 18000,
+      "val": 6000,
+      "test": 6000
+    }
+  },
+  "count_queries_sha256": "7d6162d355d9d5b8063542fc94dc8df6c0ca24004f9bd81142a2ba926258fb2e",
+  "milestone1_lock_sha256": "5f56a53c272ad771534fda1f5c111befffb369a8845edd4622e89783abf09843"
+}

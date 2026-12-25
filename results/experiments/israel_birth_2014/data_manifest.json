@@ -1,0 +1,384 @@
+{
+  "agency": "Ministry of Health, Government of Israel",
+  "release": "Israel Live Birth Dataset for 2014 (PrivBayes DP synthetic release, eps=9.98)",
+  "version": "2014 (README updated March 14, 2024)",
+  "url": "https://data.gov.il/he/datasets/ministry-health/birth-data",
+  "license": "Israeli Government Open Data (Other Open)",
+  "terms": "https://data.gov.il/dataset/birth-data/resource/b1cf2a1f-b923-40ae-a3dc-75930c3b3064/download/readme-2014-english.pdf",
+  "retrieved_date": "2026-12-06",
+  "raw_files": {
+    "data_csv": {
+      "file": "israel_birth_2014.csv",
+      "bytes": 4905768,
+      "sha256": "c493b8f09ca24f90621124b26332e63b29689814f575b9c7a1d4447b5753f751"
+    }
+  },
+  "schema": {
+    "dataset_id": "israel_birth_2014",
+    "role": "external_3",
+    "domain": "national_birth_registry",
+    "qi_num": [
+      "birth_month",
+      "mother_age_num",
+      "gestation_week_num"
+    ],
+    "qi_cat": [
+      "birth_sex",
+      "age_group_cat"
+    ],
+    "non_qi_num": [],
+    "non_qi_cat": [],
+    "sa_col": "parity",
+    "sa_order": [
+      "1",
+      "2-3",
+      "4-6",
+      "7-10",
+      "10<"
+    ],
+    "emd_mode": "ordered",
+    "target_col": "low_birth_weight",
+    "group_cols": [
+      "birth_sex",
+      "age_group_cat"
+    ],
+    "subject_id_col": "qi_group_id",
+    "dgh": {
+      "birth_sex": {
+        "M": [
+          "M",
+          "*"
+        ],
+        "F": [
+          "F",
+          "*"
+        ]
+      },
+      "age_group_cat": {
+        "<=24": [
+          "<=24",
+          "Younger_<=29",
+          "*"
+        ],
+        "25-29": [
+          "25-29",
+          "Younger_<=29",
+          "*"
+        ],
+        "30-34": [
+          "30-34",
+          "Older_>=30",
+          "*"
+        ],
+        ">=35": [
+          ">=35",
+          "Older_>=30",
+          "*"
+        ]
+      }
+    },
+    "num_domains": {
+      "birth_month": [
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0
+      ],
+      "mother_age_num": [
+        17.0,
+        19.0,
+        22.0,
+        27.0,
+        32.0,
+        35.0,
+        38.0,
+        41.0,
+        44.0,
+        45.0
+      ],
+      "gestation_week_num": [
+        28.0,
+        30.0,
+        32.0,
+        35.0,
+        39.0,
+        42.0
+      ]
+    }
+  },
+  "raw_audit": {
+    "rows_raw": 165915,
+    "rows_cleaned": 165915,
+    "exact_duplicate_rows_in_dp_release": 151125,
+    "unique_6col_combinations": 14790,
+    "unique_4qi_groups": 924,
+    "raw_columns": 6,
+    "missing_selected_cols": 0
+  },
+  "cleaning_and_design_notes": {
+    "unit": "One synthetic live birth record (no person ID; intentionally repeated combinations with minimum cell count >= 3 under PrivBayes DP eps=9.98)",
+    "leakage_guard": "Grouped all 165915 records by their exact 4-QI tuple (924 distinct groups) and assigned entire QI groups into Train/Val/Test via 5-fold StratifiedGroupKFold (zero overlapping QI groups across splits). Paired bootstrap CI on Test clusters by qi_group_id.",
+    "milestone1_gate": "Passed: 924 distinct QI groups, both binary classes well represented across all 3 splits, and strong predictive signal (raw AUROC > 0.76 under strict group split)."
+  },
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 99586,
+      "positive_count": 5391,
+      "positive_rate": 0.05413411523708152,
+      "sa_counts": {
+        "2-3": 45557,
+        "1": 32356,
+        "4-6": 17125,
+        "7-10": 4007,
+        "10<": 541
+      },
+      "sha256": "02cf0299f71253dca161273dfce0c0ccf5e097c871fba78eac2b577c2ed16540",
+      "entity_ids_sha256": "372b34e4811de9872743ca32e4440f9cc4d0d5703e08d67e5d5dab31804b9b5f",
+      "unique_entities": 524
+    },
+    "val": {
+      "rows": 33164,
+      "positive_count": 1789,
+      "positive_rate": 0.05394403570136292,
+      "sa_counts": {
+        "2-3": 15554,
+        "1": 9554,
+        "4-6": 6284,
+        "7-10": 1581,
+        "10<": 191
+      },
+      "sha256": "d0c49a29e694bce55fc0bb550e20406172675e0a3b557b1a070ac467c9cbe584",
+      "entity_ids_sha256": "2f6a0a9126b7d714fbd926886837fc1fcd170fd3bf79bb911472fbf931e59f77",
+      "unique_entities": 184
+    },
+    "test": {
+      "rows": 33165,
+      "positive_count": 1787,
+      "positive_rate": 0.053882104628373284,
+      "sa_counts": {
+        "2-3": 15492,
+        "1": 10016,
+        "4-6": 5879,
+        "7-10": 1634,
+        "10<": 144
+      },
+      "sha256": "6b9ac77c40500d49374914a315a2f2cbdd64e26a31c12547391e48c2b1ee2af3",
+      "entity_ids_sha256": "85fd14a28935d0f6cf449f204ee5bdb6302a45f231669504265716225fcb93af",
+      "unique_entities": 216
+    }
+  },
+  "balance_and_leakage_audit": {
+    "leakage": {
+      "entity_overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "forbidden_in_features": []
+    },
+    "categorical_balance": {
+      "low_birth_weight": {
+        "counts": {
+          "train": {
+            "0": 94195,
+            "1": 5391
+          },
+          "val": {
+            "0": 31375,
+            "1": 1789
+          },
+          "test": {
+            "0": 31378,
+            "1": 1787
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.9458658847629184,
+            "1": 0.05413411523708152
+          },
+          "val": {
+            "0": 0.946055964298637,
+            "1": 0.05394403570136292
+          },
+          "test": {
+            "0": 0.9461178953716267,
+            "1": 0.053882104628373284
+          }
+        },
+        "max_prop_diff": 0.0002520106087082752,
+        "cramers_v": 0.00048665050581513705,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.9805450209233211
+      },
+      "parity": {
+        "counts": {
+          "train": {
+            "1": 32356,
+            "10<": 541,
+            "2-3": 45557,
+            "4-6": 17125,
+            "7-10": 4007
+          },
+          "val": {
+            "1": 9554,
+            "10<": 191,
+            "2-3": 15554,
+            "4-6": 6284,
+            "7-10": 1581
+          },
+          "test": {
+            "1": 10016,
+            "10<": 144,
+            "2-3": 15492,
+            "4-6": 5879,
+            "7-10": 1634
+          }
+        },
+        "proportions": {
+          "train": {
+            "1": 0.3249051071435744,
+            "10<": 0.005432490510714358,
+            "2-3": 0.45746390054826985,
+            "4-6": 0.17196192235856445,
+            "7-10": 0.04023657943887695
+          },
+          "val": {
+            "1": 0.28808346399710527,
+            "10<": 0.005759257025690508,
+            "2-3": 0.4690025328669642,
+            "4-6": 0.1894825714630322,
+            "7-10": 0.04767217464720781
+          },
+          "test": {
+            "1": 0.3020051258857229,
+            "10<": 0.004341926729986432,
+            "2-3": 0.46711895070104026,
+            "4-6": 0.1772651892054877,
+            "7-10": 0.0492688074777627
+          }
+        },
+        "max_prop_diff": 0.03682164314646913,
+        "cramers_v": 0.027298862973637875,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 6.468930099552964e-49
+      },
+      "birth_sex": {
+        "counts": {
+          "train": {
+            "F": 44323,
+            "M": 55263
+          },
+          "val": {
+            "F": 18564,
+            "M": 14600
+          },
+          "test": {
+            "F": 17608,
+            "M": 15557
+          }
+        },
+        "proportions": {
+          "train": {
+            "F": 0.4450726005663447,
+            "M": 0.5549273994336553
+          },
+          "val": {
+            "F": 0.5597635990833434,
+            "M": 0.4402364009166566
+          },
+          "test": {
+            "F": 0.5309211518166742,
+            "M": 0.4690788481833258
+          }
+        },
+        "max_prop_diff": 0.11469099851699871,
+        "cramers_v": 0.0999570010000048,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.0
+      },
+      "age_group_cat": {
+        "counts": {
+          "train": {
+            "25-29": 37861,
+            "30-34": 20614,
+            "<=24": 19817,
+            ">=35": 21294
+          },
+          "val": {
+            "25-29": 6364,
+            "30-34": 13928,
+            "<=24": 5859,
+            ">=35": 7013
+          },
+          "test": {
+            "25-29": 4659,
+            "30-34": 13713,
+            "<=24": 8092,
+            ">=35": 6701
+          }
+        },
+        "proportions": {
+          "train": {
+            "25-29": 0.38018396160102824,
+            "30-34": 0.20699696744522322,
+            "<=24": 0.19899383447472535,
+            ">=35": 0.21382523647902316
+          },
+          "val": {
+            "25-29": 0.19189482571463032,
+            "30-34": 0.4199734652032324,
+            "<=24": 0.1766674707514172,
+            ">=35": 0.21146423833072006
+          },
+          "test": {
+            "25-29": 0.140479421076436,
+            "30-34": 0.41347806422433286,
+            "<=24": 0.24399216041007085,
+            ">=35": 0.20205035428916027
+          }
+        },
+        "max_prop_diff": 0.23970454052459225,
+        "cramers_v": 0.19618086339007135,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.0
+      }
+    },
+    "numeric_smd": {
+      "birth_month": {
+        "train_mean": 6.673598698612254,
+        "train_std": 3.5250846909840545,
+        "train_vs_val_smd": 0.14718142883659643,
+        "train_vs_test_smd": -0.2200263825520337
+      },
+      "mother_age_num": {
+        "train_mean": 29.26108087482176,
+        "train_std": 5.609263221062234,
+        "train_vs_val_smd": 0.19608068464379558,
+        "train_vs_test_smd": 0.12387540808708458
+      },
+      "gestation_week_num": {
+        "train_mean": 38.81855883357098,
+        "train_std": 1.2844657576637752,
+        "train_vs_val_smd": 0.023803832466937663,
+        "train_vs_test_smd": 0.003464859322292001
+      }
+    },
+    "split_rows": {
+      "train": 99586,
+      "val": 33164,
+      "test": 33165
+    }
+  },
+  "count_queries_sha256": "9ceb514346fa8633bdcd1427c1d111baaca46116e794945685a58b4b94b74908",
+  "milestone1_lock_sha256": "77b12f26a9eb993c8b167a90d2ebce0c7e623eb7c522bb7e5d344d42db375e07"
+}

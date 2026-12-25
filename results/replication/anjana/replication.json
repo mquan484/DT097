@@ -1,0 +1,90 @@
+{
+  "paper_doi": "10.1038/s41597-024-04019-z",
+  "paper_journal": "Scientific Data",
+  "code_maintainer": "IFCA-CSIC",
+  "release": "ANJANA v1.0.0",
+  "source": "https://github.com/IFCA-Advanced-Computing/anjana/tree/v1.0.0",
+  "file": "examples\\data\\hospital_extended.csv",
+  "data_sha256": "c0e57cfff64181b8238ecf65b2fab7b4ff8937c2371fd2f80c638c6756b87f81",
+  "author_commit": "7f8d9adc581a7c247c647163a7fa0263e13fa821",
+  "license": "Apache-2.0",
+  "terms": "https://www.apache.org/licenses/LICENSE-2.0",
+  "schema": {
+    "name": "object",
+    "age": "int64",
+    "gender": "object",
+    "city": "object",
+    "religion": "object",
+    "disease": "object"
+  },
+  "missing": {
+    "name": 0,
+    "age": 0,
+    "gender": 0,
+    "city": 0,
+    "religion": 0,
+    "disease": 0
+  },
+  "duplicate_rows": 0,
+  "qi": [
+    "age",
+    "gender",
+    "city"
+  ],
+  "sensitive_attribute": "disease",
+  "dependencies": {
+    "numpy": "2.0.1",
+    "pandas": "2.2.2",
+    "pycanon": "1.0.1.post2"
+  },
+  "results": {
+    "table_5": {
+      "rows": 13,
+      "min_k": 2,
+      "min_distinct_l": 1,
+      "max_nominal_emd": 0.6153846153846154,
+      "equivalence_classes": 5,
+      "expected_uniform_linkage": 0.38461538461538464,
+      "row_suppression": 0.0,
+      "exact_paper_match": true,
+      "generalization_levels": [
+        2,
+        0,
+        0
+      ],
+      "seconds": 0.037239399998725276
+    },
+    "table_6": {
+      "rows": 13,
+      "min_k": 3,
+      "min_distinct_l": 3,
+      "max_nominal_emd": 0.28205128205128205,
+      "equivalence_classes": 3,
+      "expected_uniform_linkage": 0.23076923076923078,
+      "row_suppression": 0.0,
+      "exact_paper_match": true,
+      "generalization_levels": [
+        2,
+        0,
+        1
+      ],
+      "seconds": 0.0664494000011473
+    },
+    "t_closeness_extension": {
+      "rows": 13,
+      "min_k": 3,
+      "min_distinct_l": 3,
+      "max_nominal_emd": 0.28205128205128205,
+      "equivalence_classes": 3,
+      "expected_uniform_linkage": 0.23076923076923078,
+      "row_suppression": 0.0,
+      "exact_paper_match": null,
+      "generalization_levels": [
+        2,
+        0,
+        1
+      ],
+      "seconds": 0.08628629999839177
+    }
+  }
+}

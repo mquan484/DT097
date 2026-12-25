@@ -1,0 +1,150 @@
+{
+  "dataset_id": "cms_synpuf_s4",
+  "phase": "ablation",
+  "milestone": "M2_ablation_thresholds_locked_before_test",
+  "test_file_loaded": false,
+  "lock_fingerprint": "23cfac553384969bb437cf3d2b8220f7399678bc39d9990a4b5392400abe15b3",
+  "milestone2_selection_sha256": "3127232862b287450ccc36386960fcb86da635cab224325bc25a79a3d42bd5e4",
+  "thresholds": {
+    "FUM_FULL": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.17500000000000002,
+        "validation_ap": 0.2608836799715633
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.075,
+        "validation_ap": 0.26183055380360926
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.17,
+        "validation_ap": 0.26183055380360926
+      }
+    },
+    "FUM_NO_RISK_PENALTY": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.08,
+        "validation_ap": 0.2460172282326114
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.08499999999999999,
+        "validation_ap": 0.24994856467714574
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.08499999999999999,
+        "validation_ap": 0.2460172282326114
+      }
+    },
+    "FUM_NO_QI_SIGNAL": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.195,
+        "validation_ap": 0.18404986543032403
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.18500000000000003,
+        "validation_ap": 0.18404986543032403
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.19,
+        "validation_ap": 0.18404986543032403
+      }
+    },
+    "FUM_ALT_LABEL": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.18500000000000003,
+        "validation_ap": 0.2507697098240198
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.19,
+        "validation_ap": 0.2507697098240198
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.18500000000000003,
+        "validation_ap": 0.2507697098240198
+      }
+    },
+    "FUM_ALT_STRATEGY": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.17,
+        "validation_ap": 0.1683680727567424
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.17,
+        "validation_ap": 0.1683680727567424
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.17,
+        "validation_ap": 0.1683680727567424
+      }
+    },
+    "FUM_NO_RISK_CAP": {
+      "42": {
+        "status": "ok",
+        "tau_star": 0.22,
+        "validation_ap": 0.25204529275061616
+      },
+      "123": {
+        "status": "ok",
+        "tau_star": 0.22,
+        "validation_ap": 0.25171403073210397
+      },
+      "2026": {
+        "status": "ok",
+        "tau_star": 0.22,
+        "validation_ap": 0.25181970864489145
+      }
+    }
+  },
+  "ensemble_thresholds": {
+    "FUM_FULL": {
+      "status": "ok",
+      "tau_star": 0.17500000000000002,
+      "validation_ap": 0.26183055380360926,
+      "validation_macro_f1": 0.5802546407426894
+    },
+    "FUM_NO_RISK_PENALTY": {
+      "status": "ok",
+      "tau_star": 0.08499999999999999,
+      "validation_ap": 0.2460172282326114,
+      "validation_macro_f1": 0.5818028830408473
+    },
+    "FUM_NO_QI_SIGNAL": {
+      "status": "ok",
+      "tau_star": 0.19,
+      "validation_ap": 0.18404986543032403,
+      "validation_macro_f1": 0.5163424369670039
+    },
+    "FUM_ALT_LABEL": {
+      "status": "ok",
+      "tau_star": 0.18500000000000003,
+      "validation_ap": 0.2507697098240198,
+      "validation_macro_f1": 0.5912219565285097
+    },
+    "FUM_ALT_STRATEGY": {
+      "status": "ok",
+      "tau_star": 0.17,
+      "validation_ap": 0.1683680727567424,
+      "validation_macro_f1": 0.49794996234624717
+    },
+    "FUM_NO_RISK_CAP": {
+      "status": "ok",
+      "tau_star": 0.22,
+      "validation_ap": 0.25200549374279074,
+      "validation_macro_f1": 0.5891438082965145
+    }
+  }
+}

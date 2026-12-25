@@ -1,0 +1,58 @@
+{
+  "dataset_id": "cdc_nhcs_ndi",
+  "role": "external_2",
+  "locked_date": "2026-12-06",
+  "milestone": "M1_pre_training_lock",
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "primary_klt": {
+    "k": 20,
+    "l": 3,
+    "t": 0.25,
+    "l_mode": "distinct",
+    "emd_mode": "ordered"
+  },
+  "sweep_grid": {
+    "k_values": [
+      10,
+      20,
+      50
+    ],
+    "distinct_l_values": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "t_values": [
+      0.15,
+      0.25,
+      0.5
+    ],
+    "entropy_l_checked_separately": true
+  },
+  "success_criteria": {
+    "train_suppression_max": 0.05,
+    "test_suppression_required": 0.0,
+    "privacy_constraints_checked_on": "train_published_table_actual_qi",
+    "risk_cap_rule": "train_mondrian_reference_per_dataset_with_separate_runtime_accounting",
+    "h3_auprc_superiority": "paired_bootstrap_2000_ci95_lo > 0 (Holm-Bonferroni adjusted for multi-hypothesis)",
+    "h3_tradeoff_auprc_tolerance": 0.005,
+    "fairness_group_cols": [
+      "sex",
+      "race_eth"
+    ],
+    "fairness_metrics": [
+      "fpr_gap",
+      "fnr_gap",
+      "eo_gap",
+      "ncp_gap",
+      "suppression_gap",
+      "linkage_risk_gap"
+    ],
+    "fairness_improvement_rule": "paired_bootstrap_ci95_hi < 0 on disparity delta against reference baseline"
+  }
+}

@@ -1,0 +1,459 @@
+{
+  "agency": "National Center for Health Statistics (NCHS), U.S. Centers for Disease Control and Prevention (CDC)",
+  "release": "2018 NHIS-HUD-CMS Public-Use Synthetic Linked Dataset (Implicate 1)",
+  "version": "Final_1 (Feb 2025 release)",
+  "url": "https://ftp.cdc.gov/pub/Health_Statistics/NCHS/datalinkage/synthetic_data/NHIS_HUD_CMS/",
+  "license": "U.S. Government Public-Use Synthetic Data (Public Domain)",
+  "terms": "https://www.cdc.gov/nchs/data-linkage/index.htm",
+  "retrieved_date": "2026-12-06",
+  "raw_files": {
+    "implicate_1": {
+      "file": "cdc_nhis_hud_cms_imp01.csv",
+      "bytes": 2622322,
+      "sha256": "31cb1580d3c6bf9a591620dd3e8ce04b8235da3dda762f65e9f0c8b152e9aef3"
+    }
+  },
+  "schema": {
+    "dataset_id": "cdc_nhis_hud_cms",
+    "role": "external_1",
+    "domain": "public_health_survey",
+    "qi_num": [
+      "age_band",
+      "poverty_tier",
+      "zcta_income",
+      "zcta_internet"
+    ],
+    "qi_cat": [
+      "sex",
+      "race_eth",
+      "marital",
+      "insurance_group",
+      "employment",
+      "houseown"
+    ],
+    "non_qi_num": [],
+    "non_qi_cat": [],
+    "sa_col": "psych_distress",
+    "sa_order": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "emd_mode": "ordered",
+    "target_col": "poor_health",
+    "group_cols": [
+      "sex",
+      "race_eth"
+    ],
+    "subject_id_col": "SEQNUM",
+    "dgh": {
+      "sex": {
+        "Male": [
+          "Male",
+          "*"
+        ],
+        "Female": [
+          "Female",
+          "*"
+        ]
+      },
+      "race_eth": {
+        "NH_White": [
+          "NH_White",
+          "*"
+        ],
+        "Hispanic": [
+          "Hispanic",
+          "Minority",
+          "*"
+        ],
+        "NH_Black": [
+          "NH_Black",
+          "Minority",
+          "*"
+        ],
+        "NH_Asian": [
+          "NH_Asian",
+          "Minority",
+          "*"
+        ],
+        "Other": [
+          "Other",
+          "Minority",
+          "*"
+        ]
+      },
+      "marital": {
+        "Married": [
+          "Married",
+          "*"
+        ],
+        "Unmarried": [
+          "Unmarried",
+          "NotMarried",
+          "*"
+        ],
+        "Other_Marital": [
+          "Other_Marital",
+          "NotMarried",
+          "*"
+        ]
+      },
+      "insurance_group": {
+        "Private": [
+          "Private",
+          "Insured",
+          "*"
+        ],
+        "Public_Medicaid": [
+          "Public_Medicaid",
+          "Public",
+          "Insured",
+          "*"
+        ],
+        "Public_Medicare": [
+          "Public_Medicare",
+          "Public",
+          "Insured",
+          "*"
+        ],
+        "Public_Other": [
+          "Public_Other",
+          "Public",
+          "Insured",
+          "*"
+        ],
+        "Uninsured": [
+          "Uninsured",
+          "*"
+        ]
+      },
+      "employment": {
+        "Employed": [
+          "Employed",
+          "*"
+        ],
+        "Not_Employed": [
+          "Not_Employed",
+          "*"
+        ]
+      },
+      "houseown": {
+        "Own": [
+          "Own",
+          "*"
+        ],
+        "Rent": [
+          "Rent",
+          "NonOwner",
+          "*"
+        ],
+        "Other_Housing": [
+          "Other_Housing",
+          "NonOwner",
+          "*"
+        ]
+      }
+    },
+    "num_domains": {
+      "age_band": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0
+      ],
+      "poverty_tier": [
+        0.0,
+        1.0,
+        2.0
+      ],
+      "zcta_income": [
+        0.0,
+        1.0
+      ],
+      "zcta_internet": [
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "raw_audit": {
+    "rows_raw": 22426,
+    "rows_cleaned": 22426,
+    "duplicate_rows": 0,
+    "raw_columns": 51,
+    "missing_selected_cols": 0
+  },
+  "cleaning_and_design_notes": {
+    "unit": "One synthetic NHIS adult respondent (SEQNUM)",
+    "provenance_note": "Official U.S. CDC/NCHS 2018 NHIS-HUD-CMS synthetic linked dataset (Public Domain).",
+    "leakage_guard": "Excluded CMS/HUD sparse linked post-survey fields and NHIS_CHRONICCOND; SA psych_distress and SEQNUM excluded from HGB inputs."
+  },
+  "split_seed": 42,
+  "splits": {
+    "train": {
+      "rows": 13455,
+      "positive_count": 1710,
+      "positive_rate": 0.12709030100334448,
+      "sa_counts": {
+        "0": 5603,
+        "1": 5335,
+        "2": 1657,
+        "3": 860
+      },
+      "sha256": "fe111bc4e3efb0059fa2cdb4623848a6e6cdbb76992dee7c11558894c31028f7",
+      "entity_ids_sha256": "8104163fd7c3f84320059e7fbe85756069d32ec3d9e85bdf91afabf15cb3c51c",
+      "unique_entities": 13455
+    },
+    "val": {
+      "rows": 4485,
+      "positive_count": 570,
+      "positive_rate": 0.12709030100334448,
+      "sa_counts": {
+        "0": 1880,
+        "1": 1824,
+        "2": 535,
+        "3": 246
+      },
+      "sha256": "38275e62aa6a320dc262b8491f4b062f877246aac74a9a8ca9446115ca8655f4",
+      "entity_ids_sha256": "4cdcce5a4ecbec02dbec986b047984c6a1b72bc28d78a0fd6935894a0f27a674",
+      "unique_entities": 4485
+    },
+    "test": {
+      "rows": 4486,
+      "positive_count": 570,
+      "positive_rate": 0.1270619705751226,
+      "sa_counts": {
+        "0": 1868,
+        "1": 1832,
+        "2": 508,
+        "3": 278
+      },
+      "sha256": "81f53996c8592cab5b2abe424144373d46df059646b69101277b921b0d10d8b9",
+      "entity_ids_sha256": "7ac93244667ee108c1841e752b1ae8b4a48c18a1a6107496d83a99380650efb6",
+      "unique_entities": 4486
+    }
+  },
+  "balance_and_leakage_audit": {
+    "leakage": {
+      "entity_overlap": {
+        "train_val": 0,
+        "train_test": 0,
+        "val_test": 0
+      },
+      "forbidden_in_features": []
+    },
+    "categorical_balance": {
+      "poor_health": {
+        "counts": {
+          "train": {
+            "0": 11745,
+            "1": 1710
+          },
+          "val": {
+            "0": 3915,
+            "1": 570
+          },
+          "test": {
+            "0": 3916,
+            "1": 570
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.8729096989966555,
+            "1": 0.12709030100334448
+          },
+          "val": {
+            "0": 0.8729096989966555,
+            "1": 0.12709030100334448
+          },
+          "test": {
+            "0": 0.8729380294248774,
+            "1": 0.1270619705751226
+          }
+        },
+        "max_prop_diff": 2.833042822192322e-05,
+        "cramers_v": 3.402589714343592e-05,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.9999870181025879
+      },
+      "psych_distress": {
+        "counts": {
+          "train": {
+            "0": 5603,
+            "1": 5335,
+            "2": 1657,
+            "3": 860
+          },
+          "val": {
+            "0": 1880,
+            "1": 1824,
+            "2": 535,
+            "3": 246
+          },
+          "test": {
+            "0": 1868,
+            "1": 1832,
+            "2": 508,
+            "3": 278
+          }
+        },
+        "proportions": {
+          "train": {
+            "0": 0.41642512077294686,
+            "1": 0.3965068747677443,
+            "2": 0.12315124489037532,
+            "3": 0.06391675956893349
+          },
+          "val": {
+            "0": 0.41917502787068006,
+            "1": 0.40668896321070236,
+            "2": 0.11928651059085842,
+            "3": 0.0548494983277592
+          },
+          "test": {
+            "0": 0.41640659830584037,
+            "1": 0.4083816317432011,
+            "2": 0.11324119482835489,
+            "3": 0.061970575122603656
+          }
+        },
+        "max_prop_diff": 0.011874756975456757,
+        "cramers_v": 0.014167796510528371,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.17341037338185994
+      },
+      "sex": {
+        "counts": {
+          "train": {
+            "Female": 7032,
+            "Male": 6423
+          },
+          "val": {
+            "Female": 2358,
+            "Male": 2127
+          },
+          "test": {
+            "Female": 2337,
+            "Male": 2149
+          }
+        },
+        "proportions": {
+          "train": {
+            "Female": 0.5226309921962096,
+            "Male": 0.47736900780379043
+          },
+          "val": {
+            "Female": 0.525752508361204,
+            "Male": 0.474247491638796
+          },
+          "test": {
+            "Female": 0.5209540793580026,
+            "Male": 0.4790459206419973
+          }
+        },
+        "max_prop_diff": 0.0047984290032013766,
+        "cramers_v": 0.0031195390847902522,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.8966231931097051
+      },
+      "race_eth": {
+        "counts": {
+          "train": {
+            "Hispanic": 2176,
+            "NH_Asian": 819,
+            "NH_Black": 1755,
+            "NH_White": 8554,
+            "Other": 151
+          },
+          "val": {
+            "Hispanic": 705,
+            "NH_Asian": 279,
+            "NH_Black": 544,
+            "NH_White": 2894,
+            "Other": 63
+          },
+          "test": {
+            "Hispanic": 660,
+            "NH_Asian": 289,
+            "NH_Black": 581,
+            "NH_White": 2889,
+            "Other": 67
+          }
+        },
+        "proportions": {
+          "train": {
+            "Hispanic": 0.16172426607209217,
+            "NH_Asian": 0.06086956521739131,
+            "NH_Black": 0.13043478260869565,
+            "NH_White": 0.6357487922705314,
+            "Other": 0.011222593831289483
+          },
+          "val": {
+            "Hispanic": 0.15719063545150502,
+            "NH_Asian": 0.06220735785953177,
+            "NH_Black": 0.12129319955406911,
+            "NH_White": 0.6452619843924192,
+            "Other": 0.014046822742474917
+          },
+          "test": {
+            "Hispanic": 0.14712438698172092,
+            "NH_Asian": 0.06442264823896567,
+            "NH_Black": 0.12951404369148461,
+            "NH_White": 0.6440035666518056,
+            "Other": 0.014935354436023182
+          }
+        },
+        "max_prop_diff": 0.014599879090371248,
+        "cramers_v": 0.016958652701342752,
+        "discrepancy_test": "chi2",
+        "discrepancy_p_value": 0.1153633870812567
+      }
+    },
+    "numeric_smd": {
+      "age_band": {
+        "train_mean": 5.120698625046451,
+        "train_std": 3.6366074081250277,
+        "train_vs_val_smd": 0.0033976652126072857,
+        "train_vs_test_smd": 0.02174733228081795
+      },
+      "poverty_tier": {
+        "train_mean": 1.6115942028985508,
+        "train_std": 0.670703560648351,
+        "train_vs_val_smd": 0.0019889607964028093,
+        "train_vs_test_smd": 0.008763918406226782
+      },
+      "zcta_income": {
+        "train_mean": 0.4987736900780379,
+        "train_std": 0.5000170775949536,
+        "train_vs_val_smd": -0.012039889251711724,
+        "train_vs_test_smd": -0.038130964153791795
+      },
+      "zcta_internet": {
+        "train_mean": 0.705685618729097,
+        "train_std": 0.4557508788224522,
+        "train_vs_val_smd": 0.004897523736510374,
+        "train_vs_test_smd": 0.013882826632066327
+      }
+    },
+    "split_rows": {
+      "train": 13455,
+      "val": 4485,
+      "test": 4486
+    }
+  },
+  "count_queries_sha256": "e08dbd674f8b2165ce5245cd6e83c6726c9b018db0946e1d89e53f91a199bee1",
+  "milestone1_lock_sha256": "651cc239dc1be4f05715d2f6a3e8981720a2f85cd66b7d0bedd50fc1ff475a28"
+}

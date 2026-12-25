@@ -1,0 +1,2087 @@
+{
+  "dataset_id": "israel_birth_2014",
+  "locked_at": "milestone_1_before_training",
+  "domain_source": "public_schema_codebook_only",
+  "estimation_rule": "Uniform distribution over each published EC numerical interval intersected with public codebook domain (zero raw Train support inspection) and DGH leaf set, weighted by exact EC SA frequencies",
+  "small_count_rule": "Bounded relative error uses sanity_bound = max(1, round(0.01 * N_train)); queries with true_count < 25 are additionally summarized separately via MAE; both absolute and relative errors are reported",
+  "min_support": 25,
+  "sanity_fraction": 0.01,
+  "queries": [
+    {
+      "query_id": "Q001",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          10.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1",
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q002",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          17.0,
+          22.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q003",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q004",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          12.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q005",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          30.0,
+          30.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q006",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "2-3",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q007",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q008",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q009",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "10<",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q010",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q011",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q012",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "2-3",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q013",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          4.0,
+          8.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q014",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q015",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q016",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          39.0,
+          39.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q017",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          35.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q018",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          39.0,
+          42.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q019",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          10.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q020",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          11.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q021",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          32.0,
+          44.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q022",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q023",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          35.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q024",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q025",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          17.0,
+          17.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q026",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q027",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "birth_month": [
+          6.0,
+          10.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q028",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          22.0,
+          27.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q029",
+      "family": "qi1_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          45.0,
+          45.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q030",
+      "family": "qi1_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q031",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          22.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q032",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          11.0,
+          11.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "<=24"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q033",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          11.0,
+          11.0
+        ],
+        "gestation_week_num": [
+          39.0,
+          42.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q034",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          35.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q035",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          19.0,
+          27.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q036",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          12.0
+        ],
+        "gestation_week_num": [
+          30.0,
+          30.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q037",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          35.0,
+          38.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q038",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          17.0,
+          19.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q039",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q040",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          32.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": [
+        "4-6",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q041",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          30.0
+        ],
+        "mother_age_num": [
+          38.0,
+          38.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q042",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          39.0,
+          39.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "2-3",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q043",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "2-3",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q044",
+      "family": "qi2_sa",
+      "num_ranges": {},
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          ">=35"
+        ],
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q045",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          6.0,
+          11.0
+        ],
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q046",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": [
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q047",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          17.0,
+          27.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q048",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          2.0,
+          6.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q049",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          41.0,
+          44.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q050",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          9.0,
+          12.0
+        ],
+        "mother_age_num": [
+          19.0,
+          22.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q051",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          30.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "1",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q052",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          35.0,
+          42.0
+        ],
+        "birth_month": [
+          1.0,
+          3.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q053",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          27.0,
+          41.0
+        ],
+        "gestation_week_num": [
+          35.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1",
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q054",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ],
+        "birth_month": [
+          9.0,
+          9.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "1"
+      ]
+    },
+    {
+      "query_id": "Q055",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          3.0,
+          8.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q056",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          30.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": [
+        "2-3",
+        "7-10"
+      ]
+    },
+    {
+      "query_id": "Q057",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          10.0,
+          12.0
+        ],
+        "mother_age_num": [
+          45.0,
+          45.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3"
+      ]
+    },
+    {
+      "query_id": "Q058",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          12.0,
+          12.0
+        ],
+        "mother_age_num": [
+          19.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "2-3",
+        "4-6"
+      ]
+    },
+    {
+      "query_id": "Q059",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "mother_age_num": [
+          45.0,
+          45.0
+        ],
+        "birth_month": [
+          11.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q060",
+      "family": "qi2_sa",
+      "num_ranges": {
+        "birth_month": [
+          5.0,
+          5.0
+        ],
+        "gestation_week_num": [
+          30.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": [
+        "10<"
+      ]
+    },
+    {
+      "query_id": "Q061",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          8.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q062",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          2.0,
+          5.0
+        ],
+        "gestation_week_num": [
+          28.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q063",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          10.0,
+          10.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q064",
+      "family": "qi2_only",
+      "num_ranges": {
+        "mother_age_num": [
+          27.0,
+          41.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q065",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q066",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          3.0,
+          4.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q067",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          5.0,
+          10.0
+        ],
+        "mother_age_num": [
+          35.0,
+          45.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q068",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          2.0,
+          2.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q069",
+      "family": "qi2_only",
+      "num_ranges": {},
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ],
+        "age_group_cat": [
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q070",
+      "family": "qi2_only",
+      "num_ranges": {
+        "mother_age_num": [
+          41.0,
+          45.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q071",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          4.0,
+          7.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q072",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          30.0,
+          30.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q073",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ],
+        "mother_age_num": [
+          22.0,
+          27.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q074",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          39.0,
+          39.0
+        ],
+        "mother_age_num": [
+          32.0,
+          35.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q075",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          4.0,
+          8.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q076",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          39.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q077",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q078",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          35.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q079",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          12.0
+        ],
+        "gestation_week_num": [
+          35.0,
+          42.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q080",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          11.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q081",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          30.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q082",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ],
+        "birth_month": [
+          10.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q083",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q084",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q085",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ],
+        "birth_month": [
+          9.0,
+          12.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q086",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          39.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q087",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ],
+        "birth_month": [
+          2.0,
+          6.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q088",
+      "family": "qi2_only",
+      "num_ranges": {
+        "birth_month": [
+          6.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q089",
+      "family": "qi2_only",
+      "num_ranges": {
+        "mother_age_num": [
+          22.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q090",
+      "family": "qi2_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ],
+        "mother_age_num": [
+          27.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q091",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          9.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "<=24",
+          ">=35"
+        ],
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q092",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          30.0
+        ],
+        "mother_age_num": [
+          38.0,
+          45.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q093",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          30.0,
+          35.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          ">=35"
+        ],
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q094",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          9.0,
+          12.0
+        ],
+        "gestation_week_num": [
+          32.0,
+          32.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q095",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          35.0,
+          42.0
+        ],
+        "mother_age_num": [
+          41.0,
+          45.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q096",
+      "family": "qi3_only",
+      "num_ranges": {
+        "mother_age_num": [
+          38.0,
+          41.0
+        ],
+        "birth_month": [
+          10.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q097",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          11.0
+        ],
+        "mother_age_num": [
+          17.0,
+          27.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q098",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          2.0,
+          7.0
+        ],
+        "mother_age_num": [
+          41.0,
+          45.0
+        ],
+        "gestation_week_num": [
+          30.0,
+          30.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q099",
+      "family": "qi3_only",
+      "num_ranges": {
+        "mother_age_num": [
+          17.0,
+          17.0
+        ],
+        "gestation_week_num": [
+          28.0,
+          28.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q100",
+      "family": "qi3_only",
+      "num_ranges": {
+        "mother_age_num": [
+          22.0,
+          38.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ],
+        "age_group_cat": [
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q101",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          "<=24"
+        ],
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q102",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          10.0
+        ],
+        "gestation_week_num": [
+          28.0,
+          32.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q103",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          9.0,
+          12.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ],
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q104",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          9.0,
+          11.0
+        ],
+        "mother_age_num": [
+          19.0,
+          22.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q105",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ],
+        "birth_month": [
+          10.0,
+          11.0
+        ],
+        "mother_age_num": [
+          38.0,
+          45.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q106",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          8.0
+        ],
+        "mother_age_num": [
+          32.0,
+          38.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q107",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          28.0
+        ],
+        "mother_age_num": [
+          32.0,
+          38.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q108",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ],
+        "mother_age_num": [
+          45.0,
+          45.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q109",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          5.0,
+          8.0
+        ],
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q110",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          30.0,
+          35.0
+        ],
+        "birth_month": [
+          1.0,
+          2.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q111",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          8.0,
+          12.0
+        ],
+        "gestation_week_num": [
+          35.0,
+          39.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q112",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          35.0
+        ],
+        "mother_age_num": [
+          19.0,
+          27.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q113",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          42.0,
+          42.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ],
+        "age_group_cat": [
+          "30-34",
+          "<=24",
+          ">=35"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q114",
+      "family": "qi3_only",
+      "num_ranges": {
+        "mother_age_num": [
+          32.0,
+          32.0
+        ],
+        "birth_month": [
+          2.0,
+          2.0
+        ],
+        "gestation_week_num": [
+          28.0,
+          32.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q115",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          9.0
+        ],
+        "gestation_week_num": [
+          32.0,
+          32.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q116",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          6.0,
+          10.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "M"
+        ],
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q117",
+      "family": "qi3_only",
+      "num_ranges": {
+        "birth_month": [
+          7.0,
+          12.0
+        ],
+        "mother_age_num": [
+          17.0,
+          32.0
+        ],
+        "gestation_week_num": [
+          32.0,
+          39.0
+        ]
+      },
+      "cat_sets": {},
+      "sa_values": []
+    },
+    {
+      "query_id": "Q118",
+      "family": "qi3_only",
+      "num_ranges": {
+        "mother_age_num": [
+          41.0,
+          45.0
+        ]
+      },
+      "cat_sets": {
+        "birth_sex": [
+          "F"
+        ],
+        "age_group_cat": [
+          "25-29",
+          "30-34",
+          "<=24"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q119",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          28.0,
+          30.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "30-34",
+          "<=24",
+          ">=35"
+        ],
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    },
+    {
+      "query_id": "Q120",
+      "family": "qi3_only",
+      "num_ranges": {
+        "gestation_week_num": [
+          32.0,
+          39.0
+        ]
+      },
+      "cat_sets": {
+        "age_group_cat": [
+          "25-29",
+          ">=35"
+        ],
+        "birth_sex": [
+          "M"
+        ]
+      },
+      "sa_values": []
+    }
+  ]
+}
